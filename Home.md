@@ -1,1 +1,1 @@
-Welcome to the movie-project-nextJS wiki!
+Welcome to the movie-project-nextJS wiki!!
